@@ -1,0 +1,6 @@
+{
+  "name": "تيتان - TITAN | لإدارة ديون الدكان",
+  "description": "تطبيق تيتان لإدارة ديون الدكان والزباين مع باقات اشتراك مرنة ونظام دفع متكامل والتحقق الذكي من إشعارات الدفع.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
